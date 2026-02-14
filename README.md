@@ -7,8 +7,8 @@
 ---
 
 ## 🌐 Live Demo
-You can access the live, hosted version of this agent here:
-👉 **[ADD YOUR STREAMLIT CLOUD / DEPLOYMENT LINK HERE]**
+You can access the live, hosted version of this agent here:  
+👉 **[https://workelate-stateful-agent-submission.streamlit.app/](https://workelate-stateful-agent-submission.streamlit.app/)**
 
 ---
 
